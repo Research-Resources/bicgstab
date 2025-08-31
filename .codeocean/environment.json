@@ -6,7 +6,8 @@
 		"apt": {
 			"packages": [
 				{
-					"name": "gcc"
+					"name": "gcc",
+					"version": "4:9.3.0-1ubuntu2"
 				},
 				{
 					"name": "nvidia-cuda-toolkit",
