@@ -6,6 +6,9 @@
 		"apt": {
 			"packages": [
 				{
+					"name": "gcc"
+				},
+				{
 					"name": "nvidia-cuda-toolkit",
 					"version": "10.1.243-3"
 				}
