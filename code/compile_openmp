@@ -1,0 +1,2 @@
+#!/bin/bash
+gcc -O3 -fopenmp bicgstab_openmp.c -o bicgstab_openmp -lnvToolsExt

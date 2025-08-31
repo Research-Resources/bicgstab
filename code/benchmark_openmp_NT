@@ -1,0 +1,12 @@
+#!/bin/bash
+echo "Running OpenMP benchmark for bicgstab"
+NT=64
+echo "N,NUM_THREADS,SeqIter,SeqErr,SeqTime,ParIter,ParErr,ParTime,Results" > result_openmp_$NT.csv
+for c in {1..10}
+do
+    for j in {1000000,2000000,4000000,8000000,16000000,32000000,64000000}
+    do
+        ./bicgstab_openmp $j $NT | tee -a result_openmp.csv
+    done
+done
+echo "OpenMP benchmark completed. Results saved to result_openmp.csv"
