@@ -1,5 +1,6 @@
 metadata_version: 1
-name: Experimental Code Files
+name: 'Enhancing BiCGStab Solver Performance on GPUs with CUDA Streams: A Comparative
+  Study of CPU and GPU Implementations'
 description: The zip file contains the code files and the benchmarking scripts.
 authors:
 - name: Ayaz ul Hassan Khan
